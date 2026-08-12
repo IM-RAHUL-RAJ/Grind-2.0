@@ -11,3 +11,6 @@
 
 # Tectonic
 Tectonic.toml
+
+# docx style template (generated)
+JAVA/custom-reference.docx
