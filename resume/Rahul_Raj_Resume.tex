@@ -16,7 +16,7 @@
 \usepackage{amssymb}
 
 %-------------------------- Page Layout -----------------------------
-\geometry{left=1.4cm, right=1.4cm, top=1.2cm, bottom=1.2cm}
+\geometry{left=1.25cm, right=1.25cm, top=1.0cm, bottom=1.0cm}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -41,10 +41,10 @@
   {}
   [\vspace{0.25em}\sectionrule]
 
-\titlespacing{\section}{0pt}{10pt}{6pt}
+\titlespacing{\section}{0pt}{8pt}{5pt}
 
 %-------------------------- List Style -------------------------------
-\setlist[itemize]{topsep=2pt, itemsep=2pt, leftmargin=1.2em, parsep=0pt}
+\setlist[itemize]{topsep=1.5pt, itemsep=1.5pt, leftmargin=1.2em, parsep=0pt}
 \setlist[itemize,1]{label=\textcolor{accent}{\raisebox{0.15em}{\tiny$\blacktriangleright$}}}
 
 %-------------------------- Helper Macros ----------------------------
@@ -77,7 +77,8 @@
     \faPhone\  +91-87090-04620 \hspace{0.8em} \textcolor{rule}{$\vert$} \hspace{0.8em}
     \faEnvelope\ \href{mailto:rahuldps3313@gmail.com}{rahuldps3313@gmail.com} \hspace{0.8em} \textcolor{rule}{$\vert$} \hspace{0.8em}
     \faLinkedin\ \href{https://linkedin.com/in/rahulraj75}{linkedin.com/in/rahulraj75} \hspace{0.8em} \textcolor{rule}{$\vert$} \hspace{0.8em}
-    \faGithub\ \href{https://github.com/IM-RAHUL-RAJ}{github.com/IM-RAHUL-RAJ}
+    \faGithub\ \href{https://github.com/IM-RAHUL-RAJ}{github.com/IM-RAHUL-RAJ}\\[0.35em]
+    \faMapMarker*\ Bengaluru, India --- \textbf{Ready to Relocate}
   }
 \end{center}
 
@@ -85,77 +86,66 @@
 
 %-------------------------- Summary ----------------------------------
 \section{Profile}
-\textbf{Engineer who builds systems --- not just features.} With \textbf{3+ years of experience} designing and delivering \textbf{scalable, distributed, production-grade applications} across full-stack, cloud, and DevOps ecosystems --- and actively exploring \textbf{Generative AI and Agentic AI} --- I bring a strong ownership mindset and a proven ability to drive architecture decisions, optimize system performance, and enable high-velocity engineering teams.
+\textbf{Engineer who builds systems --- not just features.} With \textbf{close to 4 years of experience} designing and delivering \textbf{scalable, distributed, production-grade applications} across full-stack, cloud, and DevOps ecosystems --- and actively exploring \textbf{Generative AI and Agentic AI} --- I bring a strong ownership mindset and a proven ability to drive architecture decisions, optimize system performance, and enable high-velocity engineering teams.
 
 %-------------------------- Experience -------------------------------
 \section{Experience}
 
 \entry{Software Engineer}{Fidelity Investments}{August 2024 -- Present}{Full-Time}
-\techstack{Java, Spring Boot, Angular, NestJS, GraphQL, TypeScript, Python, Docker, Kubernetes}
+\techstack{Java 17, Spring Boot, Microservices, Angular, GraphQL, Apache Kafka, TypeScript, Docker, AWS EKS}
 \begin{itemize}
-  \item Built \textbf{Associate \& Customer-facing} applications with \textbf{Spring Boot} and \textbf{Angular} for Trade \& Money Movement, exposing RESTful APIs under a \textbf{monorepo} for scalability and high availability.
-  \item Developed \textbf{scalable microservices}, created \textbf{Datadog} and \textbf{Splunk} monitoring dashboards, and wrote \textbf{JUnit, Mockito \& Jest} tests with \textbf{95\%+ coverage}, saving $\sim$600 minutes/week across 1,000 associates.
+  \item Built \textbf{Associate \& Customer-facing} applications with \textbf{Spring Boot} and \textbf{Angular} for Trade \& Money Movement, exposing \textbf{RESTful \& GraphQL APIs} under a \textbf{monorepo} for scalability and high availability.
+  \item Developed \textbf{scalable microservices}, created \textbf{Datadog} and \textbf{Splunk} monitoring dashboards, wrote \textbf{JUnit, Mockito \& Jest} tests with \textbf{95\%+ coverage} wired into \textbf{Jenkins CI/CD}, saving $\sim$600 minutes/week across 1,000 associates.
   \item Implemented \textbf{event-driven architecture} with \textbf{Apache Kafka}, enabling real-time data streaming and asynchronous communication, improving resilience of low-latency distributed systems.
+  \item Engineered core \textbf{Java / Spring Boot} microservices with \textbf{Spring Data JPA \& Hibernate} persistence, designed \textbf{REST/GraphQL contracts} and database schemas, and tuned \textbf{JVM \& SQL performance} for high-throughput trade flows.
   \item Integrated \textbf{AWS S3} for secure storage, optimized \textbf{Docker} images, and deployed containerized workloads on \textbf{EKS} clusters for fault-tolerant, seamless scaling.
-  \item Led the \textbf{Salesforce migration}, cutting on-prem data-centre costs by moving data and jobs to \textbf{Snowflake}.
-  \item Led the \textbf{Snaplogic ETL migration}, porting on-prem inbound data processes to Snowflake via Snaplogic pipelines.
   \item Actively exploring \textbf{Generative AI, LLMs, and Agentic AI} --- building proof-of-concept agents and RAG-based assistants with LangChain and vector databases to automate workflows.
-  \item Drove \textbf{system design discussions}, contributed to \textbf{API \& database schema} design, and mentored junior engineers on backend best practices.
+  \item Drove \textbf{system design discussions}, contributed to \textbf{API \& database schema} design, performed \textbf{code reviews in Agile/Scrum}, and mentored junior engineers on backend best practices.
 \end{itemize}
 
 \entry{Associate Software Engineer}{Fidelity Investments}{August 2023 -- July 2024}{Full-Time}
-\techstack{Java, Spring Boot, Python, Django, Streamlit, JavaScript, Docker, Kubernetes, Snowflake}
+\techstack{Java, Spring Boot, Hibernate, Angular, Python, Django, JavaScript, REST APIs, Docker, Kubernetes}
 \begin{itemize}
-  \item Migrated and decommissioned \textbf{critical monthly \& daily jobs} from on-prem to \textbf{Snowflake} and set up new pipelines.
-  \item Migrated all \textbf{full-stack applications} off on-prem VMs, implemented \textbf{TLM upgrades}, containerized apps with \textbf{Docker}, and orchestrated with \textbf{Kubernetes}, saving \textbf{200GB} of virtual-box space.
-  \item Developed the \textbf{Smart Intake Tracking} automation tool using \textbf{Streamlit} and Snowflake, eliminating manual JIRA tracking and saving \textbf{3--4 hours/week}.
+  \item Owned \textbf{end-to-end delivery of full-stack applications} (Angular frontends + \textbf{Spring Boot}/Django backends): migrated all apps off on-prem VMs with \textbf{TLM framework upgrades}, \textbf{Docker containerization}, and \textbf{Kubernetes} orchestration --- reclaiming \textbf{200GB} of VM footprint.
+  \item Developed \textbf{Java-based batch jobs and backend services} to migrate critical monthly/daily workloads off legacy infrastructure, building resilient pipelines feeding downstream applications.
+  \item Designed and developed the \textbf{Smart Intake Tracking} full-stack automation tool (\textbf{Streamlit UI + Python services + Snowflake}), replacing manual JIRA workflows and saving \textbf{3--4 hours/week}.
 \end{itemize}
 
 \entry{Full-Stack Engineer Intern}{Fidelity Investments}{February 2023 -- July 2023}{Internship}
-\techstack{Python, Django, JavaScript, NumPy, Pandas, Docker}
+\techstack{Python, Django REST Framework, JavaScript, HTML5/CSS3, MySQL, Docker}
 \begin{itemize}
-  \item Developed \textbf{Datapedia} (now an enterprise tool) enabling users to profile and visualize any table in the enterprise data lake --- profiling \textbf{1B+ records} in seconds.
-  \item Added \textbf{table-comparison} capability that cut analysts' work from \textbf{weeks to minutes}.
-\end{itemize}
-
-\entry{Subject Matter Expert}{Chegg Inc.}{February 2022 -- June 2022}{Part-Time}
-\techstack{DBMS, OS, C++, Python, JavaScript, CSS components}
-\begin{itemize}
-  \item Solved doubts for \textbf{100+ US students} on Computer Science problem-solving and projects.
-  \item Adapted to flexible US working hours, sharpening core CS fundamentals and technical expertise.
-\end{itemize}
-
-\entry{AI/ML Intern}{Nokia}{April 2022 -- August 2022}{Internship}
-\techstack{Python, OpenCV, Tkinter}
-\begin{itemize}
-  \item Built a Python tool (\textbf{Tkinter} + \textbf{OpenCV}) that tracked attendance via \textbf{facial-recognition} authentication.
-  \item Delivered a \textbf{critical client engagement} that became the client's \textbf{POC} --- my first industry-grade solution.
+  \item Developed \textbf{Datapedia} (now an enterprise tool) \textbf{end-to-end} --- Django REST backend + JavaScript frontend --- enabling users to profile and visualize any table in the enterprise data lake, profiling \textbf{1B+ records} in seconds.
+  \item Added a \textbf{table-comparison} capability that cut analysts' work from \textbf{weeks to minutes}.
 \end{itemize}
 
 %-------------------------- Leadership -------------------------------
 \section{Leadership \& Volunteering}
 \begin{itemize}
-  \item Architected and deployed \textbf{cloud-native applications} serving production workloads.
-  \item Led \textbf{containerization and Kubernetes-based deployment} transformations.
-  \item Conducted \textbf{technical sessions on Cloud \& DevOps} for \textbf{600+ engineers and interns}.
-  \item Organized and led \textbf{onboarding and mentoring programs} for early-career engineers.
+  \item Conducted \textbf{technical sessions on Cloud \& DevOps} for \textbf{600+ engineers and interns}; led \textbf{onboarding and mentoring programs} for early-career engineers.
+  \item Delivered \textbf{end-to-end deployment talks}: building \textbf{Spring Boot microservices}, \textbf{containerizing with Docker}, pushing images to \textbf{Artifactory}, and deploying to \textbf{Kubernetes clusters}.
+  \item Led deep-dive sessions on \textbf{Kubernetes Ingress controllers}, \textbf{API gateway patterns}, and \textbf{rate limiting} strategies for managing production traffic.
+  \item Presented on \textbf{AWS architecture} --- \textbf{CloudFront CDN}, \textbf{RDS}, and \textbf{S3} --- plus \textbf{Jenkins CI/CD automation} for zero-touch build-and-deploy pipelines.
 \end{itemize}
+
+\newpage
 
 %-------------------------- Projects --------------------------------
 \section{Projects}
 
-\entry{Secure Vault --- Enterprise Vault Platform}{Angular 18, Spring Boot, Spring Cloud Gateway (WebFlux), Java, AWS (S3, Textract, SageMaker, Route53, ALB), Kubernetes, Docker, Kafka, Redis, PostgreSQL/MySQL}{}{}
+\entry{Secure Vault --- Enterprise Vault Platform}{Angular 18, Spring Boot, Spring Cloud Gateway, AWS (S3, Textract, SageMaker), Kubernetes, Docker, Kafka, Redis}{}{}
 \begin{itemize}
   \item Architected a \textbf{production-grade, event-driven enterprise vault platform} for secure document ingestion, OCR-based processing, and compliance-ready audit trails.
-  \item Engineered a hardened gateway and decoupled microservices: \textbf{Angular 18} $\rightarrow$ \textbf{Route53} $\rightarrow$ \textbf{ALB} $\rightarrow$ \textbf{NGINX ingress} $\rightarrow$ \textbf{Spring Cloud Gateway} (JWT auth, \textbf{Redis rate limiting}, correlation IDs, filters); \textbf{Upload/Process/OCR} services on \textbf{S3}, \textbf{AWS Textract}, and \textbf{SageMaker} with an \textbf{IGO/NIGO rule engine} persisting to PostgreSQL/MySQL.
+  \item Engineered a hardened gateway and decoupled microservices: \textbf{Angular 18} $\rightarrow$ \textbf{Route53} $\rightarrow$ \textbf{ALB load balancing} $\rightarrow$ \textbf{NGINX ingress} $\rightarrow$ \textbf{Spring Cloud Gateway} (JWT auth, \textbf{Redis caching + rate limiting}, correlation IDs, filters).
   \item Enabled \textbf{async event-driven} integration over \textbf{Kafka}, decoupling Notification and Audit services, with end-to-end observability --- \textbf{Prometheus/Grafana}, \textbf{ELK/Splunk}, \textbf{Micrometer} --- on self-healing \textbf{Kubernetes} with \textbf{Docker}.
 \end{itemize}
 
 \vspace{0.6em}
 
-\entry{DataPedia --- Data Profiling \& Comparison Tool}{Django, Python, JavaScript, Docker, Kubernetes}{}{}
+\entry{DataPedia --- Full-Stack Data Profiling \& Comparison Platform}{JavaScript, Django REST Framework, Python, AWS (Lambda, SQS, SNS, RDS), Docker, Kubernetes, PostgreSQL/MySQL}{}{}
 \begin{itemize}
-  \item Profiles every table in the enterprise data lake in \textbf{seconds even for 1B+ records}; cut comparison time from \textbf{weeks to minutes} for \textbf{200+ analysts}. Live in production as an internal enterprise tool.
+  \item Architected an \textbf{end-to-end full-stack platform} (\textbf{Django REST APIs + JavaScript frontend}) used by \textbf{200+ analysts} to profile and compare any table in the enterprise data lake in \textbf{seconds --- even for 1B+ records}, cutting comparison time from \textbf{weeks to minutes}. \textbf{Patent filed.}
+  \item Wrote \textbf{Python extraction scripts} to pull profiling results from the platform and deployed them as \textbf{AWS Lambda} functions; fanned results out to multiple \textbf{business-analyst teams} asynchronously via \textbf{SQS queues} and \textbf{SNS notifications}.
+  \item Built a \textbf{scheduled batch-ingestion service} that consumed queued results and \textbf{batch-inserted datasets into each team's respective databases}, fully decoupling producers from consumers.
 \end{itemize}
 
 %-------------------------- Education -------------------------------
@@ -168,21 +158,22 @@
 
 \noindent
 \begin{tabular}{@{}>{\bfseries}p{3.2cm} p{\dimexpr\textwidth-3.6cm\relax}@{}}
-Languages & Java (JDK 8/11+), C, C++, Python, JavaScript (ES6+), TypeScript, SQL, GraphQL \\
-Backend & Spring Boot, Spring MVC, Spring Security, Hibernate, JPA, Node.js, Django, REST APIs, Microservices, Distributed Systems, Transaction Management, Idempotency, Concurrency \\
-Frontend & Angular, ReactJS, TailwindCSS, Bootstrap, Component-Driven Architecture \\
-Databases & MySQL, MongoDB, PostgreSQL, Snowflake \\
-Cloud \& DevOps & AWS (EKS, ECS, EC2, Lambda, SNS, SQS, S3, RDS, IAM), Google Cloud Platform, Docker, Kubernetes, Jenkins (CI/CD), SonarQube, Control-M \\
-Messaging \& Monitoring & Kafka, RabbitMQ, WebSocket, Datadog, Splunk \\
-AI \& GenAI & Large Language Models (LLMs), Generative AI, Agentic AI / AI Agents, Prompt Engineering, Retrieval-Augmented Generation (RAG), Vector Databases, LangChain, Hugging Face \\
-Testing & JUnit, Jest, Karma, Cypress, Playwright \\
-Security & OAuth2, JWT, API Security \\
-Coding Platforms & LeetCode \textbar\ CodeChef \textbar\ GeeksForGeeks \\
+Languages & Java (JDK 8/11/17), Python, JavaScript (ES6+), TypeScript, SQL, GraphQL, C, C++ \\
+Backend & Spring Boot, Spring MVC, Spring Security, Spring Cloud, Spring Data JPA, Hibernate, Node.js, Django, REST APIs, API Gateway, Microservices Architecture, Distributed Systems, Event-Driven Architecture, System Design, Design Patterns, SOLID Principles, Multithreading \& Concurrency, Transaction Management, Idempotency, Maven, Gradle \\
+Frontend & Angular, ReactJS, RxJS, TailwindCSS, Bootstrap, HTML5/CSS3, Responsive Design, Component-Driven Architecture \\
+Databases & MySQL, PostgreSQL, MongoDB, Snowflake, Redis Caching, Query Optimization \& Indexing \\
+Cloud \& DevOps & AWS (Lambda, SQS, SNS, EKS, ECS, EC2, S3, RDS, Route53, ALB, IAM), Google Cloud Platform, Docker, Kubernetes, Jenkins (CI/CD), Git, Linux/Bash, SonarQube, Control-M \\
+Messaging \& Monitoring & Apache Kafka, RabbitMQ, WebSocket, Datadog, Splunk, Prometheus, Grafana, ELK Stack, Micrometer \\
+AI \& GenAI & Large Language Models (LLMs), Generative AI, Agentic AI / AI Agents \\
+Testing & JUnit, Mockito, Jest, Karma, Cypress, Playwright, TDD, Postman \\
+Security & OAuth2, JWT, Spring Security, RBAC, API Security \\
+CS Fundamentals & Data Structures \& Algorithms, OOP, Operating Systems, DBMS, Computer Networks, Problem Solving - LeetCode, GeeksForGeeks \\
 \end{tabular}
 
 %-------------------------- Achievements ----------------------------
 \section{Achievements}
 \begin{itemize}
+  \item \textbf{Patent Filed} for \textbf{DataPedia} --- enterprise-scale full-stack data profiling platform.
   \item \textbf{2$\times$ FMR India Excellence Award} --- recognized for high-impact engineering contribution (2024 \& 2025).
   \item \textbf{Course Topper} --- NPTEL \textit{Python for Data Science}.
   \item Certified \textbf{Google Cloud Digital Leader}.

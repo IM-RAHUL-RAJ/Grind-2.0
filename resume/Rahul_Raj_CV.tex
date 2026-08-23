@@ -1,0 +1,161 @@
+%===================== Rahul Raj — Johra-format Resume =====================
+\documentclass[10.5pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage{amssymb}
+
+%-------------------------- Page Layout -----------------------------
+\geometry{left=1.25cm, right=1.25cm, top=1.0cm, bottom=1.0cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+%-------------------------- Colors -----------------------------------
+\definecolor{primary}{HTML}{1A5276}
+\definecolor{accent}{HTML}{2E86C1}
+\definecolor{graytext}{HTML}{555555}
+
+%-------------------------- Fonts ------------------------------------
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\rmdefault}
+\linespread{0.96}
+
+%-------------------------- Section Style ----------------------------
+\newcommand{\sectionrule}{{\color{primary}\titlerule[1.1pt]}}
+\titleformat{\section}
+  {\large\bfseries\color{primary}}
+  {}
+  {0pt}
+  {}
+  [\vspace{0.25em}\sectionrule]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+%-------------------------- List Style -------------------------------
+\setlist[itemize]{topsep=1pt, itemsep=1pt, leftmargin=1.2em, parsep=0pt}
+\setlist[itemize,1]{label=\textcolor{accent}{\raisebox{0.15em}{\tiny$\blacktriangleright$}}}
+
+%-------------------------- Helper Macros ----------------------------
+\newcommand{\proj}[2]{%
+  \noindent\textbf{#1} \hfill {\small\textcolor{graytext}{#2}}\par\vspace{0.15em}}
+\newcommand{\tech}[1]{%
+  \par\vspace{0.1em}\begingroup\small\itshape\color{accent}\sloppy\textbf{Technologies:} #1\par\endgroup\vspace{0.3em}}
+\newcommand{\company}[4]{%
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1 --- #2} & {\small\textit{#4}} \\[0.15em]
+    \textcolor{graytext}{\small #3} \\
+  \end{tabular*}\par\vspace{0.22em}}
+
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=primary}
+
+%============================= Document ==============================
+\begin{document}
+
+%-------------------------- Header -----------------------------------
+\begin{center}
+  {\Huge\bfseries\color{primary} Rahul Raj}\\[0.35em]
+  {\footnotesize
+    \faPhone\ +91-87090-04620 \hspace{0.8em} \textcolor{primary}{$\vert$} \hspace{0.8em}
+    \faEnvelope\ \href{mailto:rahuldps3313@gmail.com}{rahuldps3313@gmail.com} \hspace{0.8em} \textcolor{primary}{$\vert$} \hspace{0.8em}
+    \faLinkedin\ \href{https://linkedin.com/in/rahulraj75}{linkedin.com/in/rahulraj75} \hspace{0.8em} \textcolor{primary}{$\vert$} \hspace{0.8em}
+    \faGithub\ \href{https://github.com/IM-RAHUL-RAJ}{github.com/IM-RAHUL-RAJ}\\[0.35em]
+    \faMapMarker*\ Bengaluru (Ready to Relocate)
+  }
+\end{center}
+
+\vspace{0.2em}
+
+%-------------------------- Career Objective -------------------------
+\section*{CAREER OBJECTIVE}
+Over the past close-to-4 years, I have worked as a \textbf{Java Full Stack Developer}, taking charge of coding, designing, and maintaining \textbf{production-grade applications} end to end. My expertise spans server-side and client-side development --- notably in the \textbf{Angular} framework, reactive programming with \textbf{RxJS}, and component-driven UIs --- backed by \textbf{Core Java, Java 17, Spring Boot, Microservices Architecture, REST API implementation, GraphQL, system design patterns, data structures, algorithms, RDBMS, and NoSQL}. I adhere to \textbf{SDLC, Agile/Scrum methodologies, TDD, Clean Code, Design Patterns, and SOLID principles}, writing \textbf{JUnit/Mockito} tests with 95\%+ coverage wired into \textbf{Jenkins CI/CD} pipelines. I leverage \textbf{GitHub Copilot AI and Generative AI tooling} (LLMs, LangChain, RAG, Agentic AI) to enhance development efficiency and code quality, and apply cloud technologies across \textbf{AWS} --- EKS, ECS, EC2, Lambda, S3, RDS, SQS, SNS, Route53, ALB --- to build robust, fault-tolerant infrastructure. I build \textbf{event-driven systems with Apache Kafka}, containerize with Docker, orchestrate on \textbf{Kubernetes}, and ensure observability with Datadog, Splunk, Prometheus, and Grafana. I excel in debugging production issues and tuning JVM/SQL performance. On a personal note, I find fulfillment in mentoring junior engineers, driving system design discussions, conducting technical sessions on Cloud and DevOps for 600+ engineers, and continuously learning emerging technologies.
+
+%-------------------------- Work Experience --------------------------
+\section*{WORK EXPERIENCE}
+
+\company{Fidelity Investments}{Software Engineer}{Bengaluru, India \textbar\ Trade \& Money Movement (US Enterprise Client)}{Aug 2024 -- Present}
+
+\proj{Project 1: Trade \& Money Movement Platform}{Aug 2024 -- Present}
+\begin{itemize}
+  \item Built associate- and customer-facing full-stack applications (\textbf{Spring Boot} backend + \textbf{Angular} frontend) for trade and money movement, exposing \textbf{RESTful \& GraphQL APIs} under a monorepo --- improving throughput for 1,000+ associates by $\sim$600 minutes/week.
+  \item Implemented \textbf{event-driven architecture with Apache Kafka} for real-time streaming and async communication across low-latency distributed microservices; created Datadog/Splunk dashboards and drove JVM \& SQL performance tuning.
+\end{itemize}
+\tech{Java 17, Spring Boot, Microservices, Angular, GraphQL, Apache Kafka, TypeScript, Spring Data JPA, Hibernate, MySQL, Redis Caching, JUnit, Mockito, Jest, Jenkins CI/CD, SonarQube, DataDog, Splunk, Git, Agile/Scrum}
+
+\proj{Project 2: Containerization, EKS Deployment \& Storage Integration}{Aug 2024 -- Present}
+\begin{itemize}
+  \item Integrated \textbf{AWS S3} for secure storage, optimized Docker images, and deployed containerized workloads on \textbf{EKS Kubernetes} clusters behind ALB load balancing --- fault-tolerant, seamlessly scaling deployments.
+  \item Led enterprise migrations (\textbf{Salesforce data/jobs and Snaplogic ETL pipelines}) cutting on-prem data-centre costs; drive system design discussions, API/database schema design, and code reviews while mentoring junior engineers.
+\end{itemize}
+\tech{Docker, Kubernetes (EKS), AWS S3, ALB Load Balancing, Snowflake, Salesforce, Snaplogic ETL, Bash/Linux, Prometheus, Grafana, Micrometer}
+
+\vspace{0.3em}
+\company{Fidelity Investments}{Associate Software Engineer}{Bengaluru, India \textbar\ Internal Platforms}{Aug 2023 -- Jul 2024}
+
+\proj{Project 1: Full-Stack Application Modernization \& Cloud Migration}{Aug 2023 -- Jul 2024}
+\begin{itemize}
+  \item Owned end-to-end delivery of full-stack applications (\textbf{Angular frontends + Spring Boot/Django backends}): migrated all apps off on-prem VMs via TLM framework upgrades, \textbf{Docker containerization}, and \textbf{Kubernetes orchestration} --- reclaiming 200GB of VM footprint and eliminating legacy dependencies.
+\end{itemize}
+\tech{Java, Spring Boot, Hibernate, Angular, Django, Python, JavaScript, REST APIs, Docker, Kubernetes, TLM Upgrades}
+
+\proj{Project 2: Smart Intake Tracking --- Automation Tool}{Aug 2023 -- Jul 2024}
+\begin{itemize}
+  \item Designed and developed a full-stack automation tool (\textbf{Streamlit UI + Python services + Snowflake}) replacing manual JIRA workflows --- saving 3--4 hours/week across teams; also migrated critical monthly/daily batch jobs off legacy infrastructure.
+\end{itemize}
+\tech{Python, Streamlit, SQL, Snowflake, Batch Processing, Automation, JIRA REST APIs}
+
+\vspace{0.3em}
+\company{Fidelity Investments}{Full-Stack Engineer Intern}{Bengaluru, India \textbar\ Enterprise Data Lake}{Feb 2023 -- Jul 2023}
+
+\proj{Project: DataPedia --- Data Profiling \& Comparison Platform (Patent Filed)}{Feb 2023 -- Jul 2023}
+\begin{itemize}
+  \item Developed \textbf{end-to-end} (Django REST APIs + JavaScript frontend): profiles any table in the enterprise data lake in seconds --- even 1B+ records --- cutting comparison time from weeks to minutes for 200+ analysts; live as an internal enterprise tool.
+\end{itemize}
+\tech{Python, Django REST Framework, JavaScript, NumPy, Pandas, HTML/CSS, MySQL, Docker}
+
+%-------------------------- Key Skills -------------------------------
+\newpage
+\section*{KEY SKILLS}
+\noindent
+\begin{tabular}{@{}>{\bfseries}p{3.2cm} p{\dimexpr\textwidth-3.6cm\relax}@{}}
+Languages & Java (8/11/17), TypeScript, JavaScript (ES6+), Python, SQL, GraphQL, C, C++ \\
+Frameworks & Spring Boot, Spring MVC, Spring Security, Spring Cloud, Spring Data JPA, Hibernate, Node.js, Django, Microservices, Distributed Systems, Scalability \& High Availability, Event-Driven Architecture, Transaction Management, Idempotency, Maven, Gradle \\
+Web Technologies & Angular, ReactJS, RxJS, TailwindCSS, Bootstrap, HTML5/CSS3, Responsive Design, Component-Driven Architecture \\
+Databases & MySQL, PostgreSQL, MongoDB, Snowflake, Redis Caching, Query Optimization \& Indexing \\
+Cloud \& DevOps & AWS (EKS, ECS, EC2, Lambda, SQS, SNS, S3, RDS, Route53, ALB, IAM), Google Cloud Platform, Docker, Kubernetes, Jenkins (CI/CD), Git, Linux/Bash, SonarQube, Control-M \\
+Web Services & REST APIs (JSON), GraphQL, WebSocket, API Gateway, OAuth2, JWT, RBAC \\
+Messaging & Apache Kafka, RabbitMQ \\
+Monitoring & Datadog, Splunk, Prometheus, Grafana, ELK Stack, Micrometer \\
+AI \& Tools & GitHub Copilot AI, Generative AI, LLMs, Agentic AI, RAG, Vector Databases, LangChain, Hugging Face, IntelliJ IDEA, VS Code, Postman \\
+Testing & JUnit, Mockito, Jest, Karma, Cypress, Playwright, TDD \\
+Methodologies & SDLC, Agile, Scrum, Kanban, Clean Code, SOLID Principles, Design Patterns, System Design \\
+Domain & Banking, Finance, Trade \& Money Movement, Data Engineering, Enterprise Platforms \\
+CS Fundamentals & Data Structures \& Algorithms, OOP, Operating Systems, DBMS, Computer Networks \\
+\end{tabular}
+
+%-------------------------- Education --------------------------------
+\section*{EDUCATION QUALIFICATION}
+\noindent
+\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+\textbf{The National Institute of Engineering, Mysuru} & August 2019 -- July 2023\\
+{\small\textcolor{graytext}{B.E. in Information Science Engineering --- CGPA: 9.0}} & \\
+\end{tabular*}
+
+%-------------------------- Achievements ------------------------------
+\section*{ACHIEVEMENTS \& LEADERSHIP}
+\begin{itemize}
+  \item \textbf{Patent Filed} for DataPedia --- enterprise-scale full-stack data profiling platform.
+  \item \textbf{2$\times$ FMR India Excellence Award} --- recognized for high-impact engineering contribution (2024 \& 2025).
+  \item Certified \textbf{Google Cloud Digital Leader}.
+  \item \textbf{Course Topper} --- NPTEL \textit{Python for Data Science}.
+  \item Solved \textbf{1000+ DSA problems} across LeetCode, CodeChef, and GeeksforGeeks.
+  \item Conducted technical sessions on \textbf{Cloud \& DevOps for 600+ engineers}: end-to-end deployment talks --- \textbf{Spring Boot microservices, Docker, Artifactory, Kubernetes clusters, Ingress, API Gateway, rate limiting, CloudFront CDN, RDS, S3, Jenkins CI/CD}.
+\end{itemize}
+
+\end{document}
