@@ -14,6 +14,8 @@
 - **Send Tue–Thu, 9:30–11:30 AM** their timezone.
 - **Follow up twice max** (Day 5, Day 12) in the same thread, then move on.
 - Open with **one specific hook**: their post, their stack, shared tooling, college.
+- **Signatures:** full block (name · title+company · email · phone · links) on **emails only**. On LinkedIn DMs skip it — your profile card already shows who you are; one inline line suffices.
+- **Opener formula = hook → credential → ask.** Don't burn the first line on "I'm Rahul, SWE at Fidelity" — earn attention with something specific about THEM, then drop the credential.
 
 ---
 
@@ -50,7 +52,9 @@ If you feel the fit after a skim, would you be comfortable referring me? No pres
 
 Best,
 Rahul Raj
-+91-87090-04620 | linkedin.com/in/rahulraj75 | github.com/IM-RAHUL-RAJ
+Software Engineer | Fidelity Investments
+rahuldps3313@gmail.com · +91-8709004620
+linkedin.com/in/rahulraj75 · github.com/IM-RAHUL-RAJ
 ```
 
 ## 5️⃣ Cold Email — Hiring Manager (no specific req yet)
@@ -66,6 +70,9 @@ Open roles aside — is your team growing? Happy to share my resume or jump on a
 
 Regards,
 Rahul Raj
+Software Engineer | Fidelity Investments
+rahuldps3313@gmail.com · +91-8709004620
+linkedin.com/in/rahulraj75 · github.com/IM-RAHUL-RAJ
 ```
 
 ## 6️⃣ Follow-Up (Day 5, same thread)
